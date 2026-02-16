@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جواهر| تجربة ذهبية لا تُنسى</title>
+    <meta name="description" content="استكشف عالم الذهب الفاخر - تصاميم فريدة وأسعار حصرية">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <div class="floating-menu">
+        <button class="fab-main">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="fab-options">
+            <a href="https://wa.me/201000000000" class="fab-option" data-tooltip="واتساب">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="tel:+201000000000" class="fab-option" data-tooltip="اتصل بنا">
+                <i class="fas fa-phone"></i>
+            </a>
+            <a href="#contact" class="fab-option" data-tooltip="راسلنا">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-circle">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <span class="brand-text"> جواهر</span>
+            </div>
+            <button class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#prices" class="nav-link"><i class="fas fa-chart-line"></i> الأسعار</a></li>
+                <li><a href="#products" class="nav-link"><i class="fas fa-shopping-bag"></i> المنتجات</a></li>
+                <li><a href="#gallery" class="nav-link"><i class="fas fa-images"></i> المعرض</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>15 عاماً من التميز</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="word">عالم</span>
+                <span class="word">من</span>
+                <span class="word gold-text">الذهب</span>
+            </h1>
+            <p class="hero-subtitle">تصاميم فريدة تعكس ذوقك الرفيع</p>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary">
+                    <span>استكشف المنتجات</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <a href="#prices" class="btn btn-outline">
+                    <i class="fas fa-chart-line"></i>
+                    <span>أسعار اليوم</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <i class="fas fa-ring"></i>
+                <span>خواتم</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-gem"></i>
+                <span>سلاسل</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-crown"></i>
+                <span>أساور</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Prices Dashboard -->
+    <section id="prices" class="prices-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">محدث لحظياً</span>
+                <h2 class="section-title">أسعار الذهب <span class="highlight">اليوم</span></h2>
+            </div>
+
+            <div class="prices-dashboard">
+                <!-- Gold Prices -->
+                <div class="dashboard-row">
+                    <h3 class="row-title"><i class="fas fa-coins"></i> أسعار الذهب بالجرام</h3>
+                    <div class="price-cards">
+                        <div class="price-card premium">
+                            <div class="card-header">
+                                <i class="fas fa-crown"></i>
+                                <span>عيار 24</span>
+                            </div>
+                            <div class="price-value" id="gold24">
+                                <span class="loading-pulse"></span>
+                            </div>
+                            <div class="price-label">جنيه مصري</div>
+                            <div class="price-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>+0.5%</span>
+                            </div>
+                        </div>
+
+                        <div class="price-card featured">
+                            <div class="badge-popular">الأكثر طلباً</div>
+                            <div class="card-header">
+                                <i class="fas fa-gem"></i>
+                                <span>عيار 21</span>
+                            </div>
+                            <div class="price-value" id="gold21">
+                                <span class="loading-pulse"></span>
+                            </div>
+                            <div class="price-label">جنيه مصري</div>
+                            <div class="price-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>+0.4%</span>
+                            </div>
+                        </div>
+
+                        <div class="price-card premium">
+                            <div class="card-header">
+                                <i class="fas fa-ring"></i>
+                                <span>عيار 18</span>
+                            </div>
+                            <div class="price-value" id="gold18">
+                                <span class="loading-pulse"></span>
+                            </div>
+                            <div class="price-label">جنيه مصري</div>
+                            <div class="price-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>+0.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Currency Rates -->
+                <div class="dashboard-row">
+                    <h3 class="row-title"><i class="fas fa-exchange-alt"></i> أسعار العملات مقابل الجنيه</h3>
+                    <div class="currency-cards">
+                        <div class="currency-card">
+                            <div class="flag-icon">🇺🇸</div>
+                            <div class="currency-info">
+                                <span class="currency-name">الدولار الأمريكي</span>
+                                <span class="currency-code">USD</span>
+                            </div>
+                            <div class="currency-rate" id="usd-rate">
+                                <span class="loading-pulse"></span>
+                            </div>
+                        </div>
+
+                        <div class="currency-card">
+                            <div class="flag-icon">🇪🇺</div>
+                            <div class="currency-info">
+                                <span class="currency-name">اليورو</span>
+                                <span class="currency-code">EUR</span>
+                            </div>
+                            <div class="currency-rate" id="eur-rate">
+                                <span class="loading-pulse"></span>
+                            </div>
+                        </div>
+
+                        <div class="currency-card">
+                            <div class="flag-icon">🇬🇧</div>
+                            <div class="currency-info">
+                                <span class="currency-name">الجنيه الإسترليني</span>
+                                <span class="currency-code">GBP</span>
+                            </div>
+                            <div class="currency-rate" id="gbp-rate">
+                                <span class="loading-pulse"></span>
+                            </div>
+                        </div>
+
+                        <div class="currency-card">
+                            <div class="flag-icon">🇸🇦</div>
+                            <div class="currency-info">
+                                <span class="currency-name">الريال السعودي</span>
+                                <span class="currency-code">SAR</span>
+                            </div>
+                            <div class="currency-rate" id="sar-rate">
+                                <span class="loading-pulse"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="update-time">
+                    <i class="fas fa-sync-alt"></i>
+                    <span id="lastUpdate">آخر تحديث: جاري التحميل...</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">تشكيلة حصرية</span>
+                <h2 class="section-title">مجموعتنا <span class="highlight">المميزة</span></h2>
+            </div>
+
+            <div class="filters-bar">
+                <button class="filter-chip active" data-filter="all">
+                    <i class="fas fa-th"></i>
+                    الكل
+                </button>
+                <button class="filter-chip" data-filter="rings">
+                    <i class="fas fa-ring"></i>
+                    خواتم
+                </button>
+                <button class="filter-chip" data-filter="necklaces">
+                    <i class="fas fa-gem"></i>
+                    سلاسل
+                </button>
+                <button class="filter-chip" data-filter="bracelets">
+                    <i class="fas fa-hand-sparkles"></i>
+                    أساور
+                </button>
+                <button class="filter-chip" data-filter="earrings">
+                    <i class="fas fa-circle-notch"></i>
+                    أقراط
+                </button>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-item" data-category="rings">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                        <div class="product-badge new">جديد</div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">خاتم ملكي فاخر</h3>
+                        <p class="product-desc">تصميم عصري بلمسة كلاسيكية</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                5 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 21
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('خاتم ملكي فاخر')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-item" data-category="necklaces">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <div class="product-badge hot">الأكثر مبيعاً</div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">سلسلة إيطالية راقية</h3>
+                        <p class="product-desc">تصميم إيطالي أصلي</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                12 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 21
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('سلسلة إيطالية راقية')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-item" data-category="bracelets">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-hand-sparkles"></i>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">أسورة مرصعة</h3>
+                        <p class="product-desc">تصميم فرنسي فاخر</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                18 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 21
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('أسورة مرصعة')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-item" data-category="earrings">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-circle-notch"></i>
+                        </div>
+                        <div class="product-badge new">جديد</div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">أقراط دائرية أنيقة</h3>
+                        <p class="product-desc">تصميم عصري مميز</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                4 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 18
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('أقراط دائرية أنيقة')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-item" data-category="rings">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">دبلة زواج كلاسيكية</h3>
+                        <p class="product-desc">تصميم تقليدي راقي</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                4 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 18
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('دبلة زواج كلاسيكية')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-item" data-category="necklaces">
+                    <div class="product-visual">
+                        <div class="product-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">سلسلة بدلاية نجمة</h3>
+                        <p class="product-desc">تصميم شبابي عصري</p>
+                        <div class="product-specs">
+                            <span class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                8 جرام
+                            </span>
+                            <span class="spec">
+                                <i class="fas fa-certificate"></i>
+                                عيار 21
+                            </span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="btn-icon" onclick="showProductDetails('سلسلة بدلاية نجمة')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                            <a href="#contact" class="btn-small">استفسر الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>ضمان الجودة</h3>
+                    <p>جميع منتجاتنا أصلية ومختومة</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <h3>استبدال مجاني</h3>
+                    <p>خدمة الاستبدال والصيانة</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>أسعار تنافسية</h3>
+                    <p>أفضل الأسعار في السوق</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>خدمة عملاء 24/7</h3>
+                    <p>نحن هنا لخدمتك دائماً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">معرضنا</span>
+                <h2 class="section-title">لحظات <span class="highlight">ذهبية</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-icon"><i class="fas fa-ring fa-4x"></i></div>
+                    <div class="gallery-overlay">
+                        <h4>خواتم فاخرة</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-icon"><i class="fas fa-gem fa-4x"></i></div>
+                    <div class="gallery-overlay">
+                        <h4>سلاسل مميزة</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-icon"><i class="fas fa-crown fa-4x"></i></div>
+                    <div class="gallery-overlay">
+                        <h4>أساور ملكية</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-icon"><i class="fas fa-heart fa-4x"></i></div>
+                    <div class="gallery-overlay">
+                        <h4>هدايا رومانسية</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">تواصل معنا</span>
+                <h2 class="section-title">دعنا <span class="highlight">نساعدك</span></h2>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <h4>اتصل بنا</h4>
+                        <p><a href="tel:+201000000000">01000000000</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h4>واتساب</h4>
+                        <p><a href="https://wa.me/201000000000">تواصل الآن</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>موقعنا</h4>
+                        <p>القاهرة، مصر<br>شارع الذهب</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>مواعيد العمل</h4>
+                        <p>السبت - الخميس<br>10 ص - 10 م</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass">
+                    <h3>أرسل لنا رسالة</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <i class="fas fa-user"></i>
+                                <input type="text" name="name" placeholder="الاسم" required>
+                            </div>
+                            <div class="form-field">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" name="email" placeholder="البريد الإلكتروني">
+                        </div>
+                        <div class="form-field">
+                            <i class="fas fa-comment"></i>
+                            <textarea name="message" placeholder="رسالتك" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-circle large">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>عملة ذهب</h3>
+                    <p>حيث يلتقي الذهب بالإبداع</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 عملة ذهب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content glass">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <i class="fas fa-gem fa-4x"></i>
+                </div>
+                <h3 id="modalTitle">اسم المنتج</h3>
+                <p>تفاصيل المنتج ستظهر هنا</p>
+                <a href="#contact" class="btn btn-primary">استفسر الآن</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
